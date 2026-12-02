@@ -316,3 +316,6 @@ cypress/screenshots
 # Local temporary fixtures and screenshots
 /tmp/
 /artifacts/
+
+# YouTube content scraper runtime output
+scripts/youtube_content_scraper/output/
