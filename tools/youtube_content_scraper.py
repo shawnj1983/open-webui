@@ -1,6 +1,6 @@
 """
 title: YouTube Content Scraper
-author: Shawn Johnston
+author: Alfred
 author_url: https://github.com/shawnj1983/open-webui
 description: Scrape YouTube for content about Hermes, Crusher, open source apps/code, and making money with AI. Also supports custom search queries and optional transcript fetch.
 version: 1.0.0
