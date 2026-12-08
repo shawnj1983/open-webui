@@ -366,7 +366,7 @@ class Pipe:
 						<div class="flex-1">
 							<Tooltip content={$i18n.t('e.g. My Filter')} placement="top-start">
 								<input
-									class="w-full text-2xl font-normal bg-transparent outline-hidden "
+									class="w-full text-2xl font-normal bg-transparent outline-hidden"
 									type="text"
 									placeholder={$i18n.t('Function Name')}
 									bind:value={name}

@@ -26,7 +26,7 @@
 <Modal size="sm" bind:show>
 	<div>
 		<div class=" flex justify-between dark:text-gray-100 px-5 pt-4 pb-1.5">
-			<h1 class="text-lg font-normal self-center ">
+			<h1 class="text-lg font-normal self-center">
 				{$i18n.t('Manage')}
 			</h1>
 			<button

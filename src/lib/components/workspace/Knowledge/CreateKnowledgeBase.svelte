@@ -74,7 +74,7 @@
 		}}
 	>
 		<div class=" w-full flex flex-col justify-center">
-			<div class=" text-2xl font-normal  mb-2.5">
+			<div class=" text-2xl font-normal mb-2.5">
 				{$i18n.t('Create a knowledge base')}
 			</div>
 

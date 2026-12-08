@@ -112,7 +112,7 @@
 		<!-- Header -->
 		<div class="flex justify-between dark:text-gray-100 px-5 pt-4 pb-2">
 			<input
-				class="w-full text-lg font-normal bg-transparent outline-hidden  placeholder:text-gray-300 dark:placeholder:text-gray-700"
+				class="w-full text-lg font-normal bg-transparent outline-hidden placeholder:text-gray-300 dark:placeholder:text-gray-700"
 				type="text"
 				bind:value={name}
 				placeholder={$i18n.t('Automation title')}

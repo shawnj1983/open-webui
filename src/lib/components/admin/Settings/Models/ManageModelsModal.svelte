@@ -40,7 +40,7 @@
 <Modal size="sm" bind:show>
 	<div>
 		<div class=" flex justify-between dark:text-gray-100 px-5 pt-4">
-			<div class=" text-lg font-normal self-center ">
+			<div class=" text-lg font-normal self-center">
 				{$i18n.t('Manage Models')}
 			</div>
 			<button

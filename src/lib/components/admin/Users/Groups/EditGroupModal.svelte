@@ -134,7 +134,7 @@
 <Modal size="lg" bind:show>
 	<div>
 		<div class=" flex justify-between dark:text-gray-100 px-5 pt-4 mb-1.5">
-			<div class=" text-lg font-normal self-center ">
+			<div class=" text-lg font-normal self-center">
 				{#if custom}
 					{#if edit}
 						{$i18n.t('Edit User Group')}
