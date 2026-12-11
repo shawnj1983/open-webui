@@ -37,7 +37,7 @@
 <Modal bind:show size="sm">
 	<div class="flex flex-col h-full">
 		<div class="flex justify-between items-center dark:text-gray-100 px-5 pt-4 pb-1.5">
-			<h1 class="text-lg font-normal self-center ">
+			<h1 class="text-lg font-normal self-center">
 				{$i18n.t('Attach Webpage')}
 			</h1>
 			<button

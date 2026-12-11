@@ -2,19 +2,10 @@
 	import fileSaver from 'file-saver';
 	const { saveAs } = fileSaver;
 
-	import {
-		chatId,
-		user,
-		settings
-	} from '$lib/stores';
+	import { chatId, user, settings } from '$lib/stores';
 	import { refreshChatList } from '$lib/stores/chat-list';
 
-	import {
-		archiveAllChats,
-		deleteAllChats,
-		getAllChats,
-		importChats
-	} from '$lib/apis/chats';
+	import { archiveAllChats, deleteAllChats, getAllChats, importChats } from '$lib/apis/chats';
 	import { getImportOrigin, convertOpenAIChats } from '$lib/utils';
 	import { onMount, getContext } from 'svelte';
 	import { goto } from '$app/navigation';

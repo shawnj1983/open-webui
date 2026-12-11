@@ -95,7 +95,7 @@
 						>
 							<ArrowRightCircle className="size-6" aria-hidden="true" />
 						</button>
-						<div class="mt-1.5  text-base font-normal" aria-hidden="true">
+						<div class="mt-1.5 text-base font-normal" aria-hidden="true">
 							{$i18n.t(`Get started`)}
 						</div>
 					</div>
